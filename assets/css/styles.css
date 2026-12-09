@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Integrated Health Partners — site styles
+   Post-Acute Medical Services — site styles
    ========================================================================== */
 
 :root {
@@ -863,7 +863,7 @@ ul { margin: 0; padding: 0; }
 /* Phones: the sticky section tabs already list the six services, so hide the duplicate pill row */
 @media (max-width: 960px) { .svc-tabs { display: none; } }
 
-/* Phones/tablets: read the IHP Difference heading first, then use the diagram */
+/* Phones/tablets: read the What Sets Us Apart heading first, then use the diagram */
 @media (max-width: 960px) {
   .difference { background: #fff; }
   .difference::before { display: none; }

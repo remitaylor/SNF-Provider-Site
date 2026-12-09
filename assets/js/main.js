@@ -1,4 +1,4 @@
-/* Integrated Health Partners — site interactions */
+/* Post-Acute Medical Services — site interactions */
 (function () {
   'use strict';
 
@@ -334,7 +334,7 @@
         .then(function (r) {
           if (!r.ok) throw new Error('Request failed');
           form.reset();
-          done('Thank you. A member of the IHP team will be in touch shortly.');
+          done('Thank you. A member of our team will be in touch shortly.');
         })
         .catch(function () { done('Sorry, something went wrong. Please try again or email us directly.', true); });
     });

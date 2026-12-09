@@ -1,6 +1,6 @@
 # SNF-Provider-Site
 
-Website for **Integrated Health Partners (IHP)**, powered by AMA. IHP was formerly the SNF Provider Program.
+Website for **Post-Acute Medical Services**, powered by AMA. Formerly Integrated Health Partners (Post-Acute Medical Services) and, before that, the SNF Provider Program. Renamed on the site 2026-12-09.
 
 This is a static site (HTML, CSS and vanilla JavaScript) with no build step or dependencies. It follows the *Proposed Website Sitemap, Draft V1* and the homepage concept direction (modern, interactive design with strong service and outcomes sections).
 
@@ -8,8 +8,8 @@ This is a static site (HTML, CSS and vanilla JavaScript) with no build step or d
 
 | File | Nav item | Sections (from the sitemap) |
 | --- | --- | --- |
-| `index.html` | Home | Hero → The IHP Difference (interactive services diagram) → How Our Model Works → Impact stats + testimonial → Executive Leadership → Partnership CTA |
-| `about.html` | About IHP | `#who-we-are`, `#mission`, `#leadership` |
+| `index.html` | Home | Hero → What Sets Us Apart (interactive services diagram) → How Our Model Works → Impact stats + testimonial → Executive Leadership → Partnership CTA |
+| `about.html` | About Us | `#who-we-are`, `#mission`, `#leadership` |
 | `our-model.html` | Our Model | `#integrated-care-model`, `#how-we-partner`, `#post-acute-approach` |
 | `services.html` | Services | Expandable cards: `#primary-care`, `#medical-directorship`, `#psychological-care`, `#behavioral-health`, `#lab-diagnostics`, `#ancillary-services` |
 | `outcomes.html` | Outcomes & Impact | `#program-metrics` (animated counters), `#clinical-outcomes` (charts), `#operational-impact`, `#success-stories` |
@@ -24,7 +24,7 @@ Linking to a service anchor (for example `services.html#behavioral-health`) open
 assets/
   css/styles.css     All styles; design tokens (colors, radii, shadows) are at the top in :root
   js/main.js         Mobile nav, scroll reveal, counters, charts, carousels, service cards, form
-  img/               IHP logo (color + white), mark, favicons
+  img/               Post-Acute Medical Services logo (color + white), mark, favicons
   img/photos/        Site photography (see below)
 ```
 
@@ -59,7 +59,7 @@ Most photos are final, high-resolution images. The facility exterior is still cr
 | `step-integrate.jpg` | Model step 02, Services "Every service, connected", Partnerships, Outcomes case | 1600 × 900 | Final image provided |
 | `step-optimize.jpg` | Model step 03 (crop of the Ancillary photo) | 1000 × 532 | Final image provided |
 | `facility-exterior.jpg` | Testimonial, Who We Serve, case studies | 2400 × 1200 | Soft, replace |
-| `bg-interior-blur.jpg` | Background of the IHP Difference section | 1536 × 1024 | Final image provided |
+| `bg-interior-blur.jpg` | Background of the Post-Acute Medical Services Difference section | 1536 × 1024 | Final image provided |
 | `bg-facility-blur.jpg` | Blurred background in Impact + Testimonial | any (blurred) | OK |
 | `leader-corby.jpg` | Corby headshot | 512 × 512 (square) | Final headshot provided; an 800px+ version would look sharper on large screens |
 | `leader-arshad.jpg` | Dr. Arshad headshot | 512 × 512 (square) | Final headshot provided; an 800px+ version would look sharper on large screens |
@@ -76,11 +76,15 @@ Most photos are final, high-resolution images. The facility exterior is still cr
 
 ## Open questions (from the sitemap draft)
 
-1. Are all proposed service lines currently offered by IHP, or are some future capabilities?
+1. Are all proposed service lines currently offered by Post-Acute Medical Services, or are some future capabilities?
 2. Which clinical and operational outcomes can be published?
 3. Who should be featured on the Executive Leadership page?
-4. Which post-acute settings should IHP explicitly market to beyond SNFs?
-5. What makes IHP's model different from MedOne, Eventus and other competitors?
+4. Which post-acute settings should Post-Acute Medical Services explicitly market to beyond SNFs?
+5. What makes Post-Acute Medical Services's model different from MedOne, Eventus and other competitors?
 6. What is the ideal next action for a prospective owner-operator visiting the site?
 7. Should provider recruitment or careers be included in the initial sitemap?
 8. Which future portal capabilities should the website architecture accommodate?
+
+## Brand (2026-12-09)
+- Name: **Post-Acute Medical Services** (no abbreviation is used on the site).
+- `assets/img/logo.png` (header), `logo-white.png` (footer), `mark-white.png` (homepage service diagram), `favicon.png`, `apple-touch-icon.png` and `og-image.jpg` are all made from the logo files the team supplied.
