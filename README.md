@@ -9,11 +9,11 @@ This is a static site (HTML, CSS and vanilla JavaScript) with no build step or d
 | File | Nav item | Sections (from the sitemap) |
 | --- | --- | --- |
 | `index.html` | Home | Hero → What Sets Us Apart (interactive services diagram) → How Our Model Works → Impact stats + testimonial → Executive Leadership → Partnership CTA |
-| `about.html` | About Us | `#who-we-are`, `#mission`, `#leadership` |
-| `our-model.html` | Our Model | `#integrated-care-model`, `#how-we-partner`, `#post-acute-approach` |
+| `about.html` | About Us | `#who-we-are`, `#commitment`, `#committees`, `#committee-impact`, `#leadership` |
+| `our-model.html` | Our Model | `#integrated-care-model`, `#how-we-partner`, `#provider-coverage`, `#clinical-support` |
 | `services.html` | Services | Expandable cards: `#primary-care`, `#medical-directorship`, `#psychological-care`, `#behavioral-health`, `#lab-diagnostics`, `#ancillary-services` |
 | `outcomes.html` | Outcomes & Impact | `#program-metrics` (animated counters), `#clinical-outcomes` (charts), `#operational-impact`, `#success-stories` |
-| `partnerships.html` | Partnerships | `#why-partner`, `#who-we-serve`, `#partnership-approach` |
+| `partnerships.html` | Partnerships | `#why-partner`, `#who-we-serve`, `#where-we-serve`, `#partnership-approach` |
 | `contact.html` | Contact / Partner With Us | `#partnership-inquiries` (form), `#general-contact`, Provider Portal "coming soon" |
 
 Linking to a service anchor (for example `services.html#behavioral-health`) opens that card automatically.
@@ -88,3 +88,18 @@ Most photos are final, high-resolution images. The facility exterior is still cr
 ## Brand (2026-12-09)
 - Name: **Post-Acute Medical Services** (no abbreviation is used on the site).
 - `assets/img/logo.png` (header), `logo-white.png` (footer), `mark-white.png` (homepage service diagram), `favicon.png`, `apple-touch-icon.png` and `og-image.jpg` are all made from the logo files the team supplied.
+
+## Content from the 2027 overview deck (2026-12-09)
+Source: *Post-Acute Medical Services Overview 2027* (PowerPoint from the team).
+- **Service lines** (slide 4): Primary Care, Wound Care, Psychiatry, Laboratory Services, Ancillary Services. Used in the homepage diagram, the Services page, and every menu and footer. Details come from slides 8–9.
+- **Homepage**: "Services designed for skilled nursing facilities" (slide 5).
+- **Our Model**: Integrated Clinical Service Delivery (slide 7), Clinical Care & Provider Coverage (slide 8), Clinical Support, Quality & Intervention (slide 9).
+- **About**: Our Commitment and Our Promise (slides 4, 14, 15), Governing Committees and what they drive (slides 11–12).
+- **Partnerships**: Where We Serve (slide 13).
+
+### To confirm with the team
+1. Slide 13's map shades **Illinois** as coming soon, but its list says **Indiana**. The site uses the list (Indiana).
+2. The deck's cover says "**AMA** Post-Acute Medical Services"; the logo supplied for the site says "Post-Acute Medical Services".
+3. **Wound Care** and **Ancillary Services** have one-line descriptions only in the deck; their "What's included" lists are kept short. Add detail if available.
+4. **Wound Care** has no photo of its own yet (it uses the care-team photo).
+5. Outcomes & Impact numbers and case studies are still placeholders (the deck has no metrics).
