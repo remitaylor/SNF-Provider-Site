@@ -1,6 +1,6 @@
 # SNF-Provider-Site
 
-Website for **Post-Acute Medical Services**, powered by AMA. Formerly Integrated Health Partners (Post-Acute Medical Services) and, before that, the SNF Provider Program. Renamed on the site 2026-12-09.
+Website for **Post-Acute Medical Services**, powered by AMA. Formerly Integrated Health Partners (IHP) and, before that, the SNF Provider Program. Renamed on the site 2026-12-09.
 
 This is a static site (HTML, CSS and vanilla JavaScript) with no build step or dependencies. It follows the *Proposed Website Sitemap, Draft V1* and the homepage concept direction (modern, interactive design with strong service and outcomes sections).
 
@@ -59,7 +59,7 @@ Most photos are final, high-resolution images. The facility exterior is still cr
 | `step-integrate.jpg` | Model step 02, Services "Every service, connected", Partnerships, Outcomes case | 1600 × 900 | Final image provided |
 | `step-optimize.jpg` | Model step 03 (crop of the Ancillary photo) | 1000 × 532 | Final image provided |
 | `facility-exterior.jpg` | Testimonial, Who We Serve, case studies | 2400 × 1200 | Soft, replace |
-| `bg-interior-blur.jpg` | Background of the Post-Acute Medical Services Difference section | 1536 × 1024 | Final image provided |
+| `bg-interior-blur.jpg` | Background of the What Sets Us Apart section | 1536 × 1024 | Final image provided |
 | `bg-facility-blur.jpg` | Blurred background in Impact + Testimonial | any (blurred) | OK |
 | `leader-corby.jpg` | Corby headshot | 512 × 512 (square) | Final headshot provided; an 800px+ version would look sharper on large screens |
 | `leader-arshad.jpg` | Dr. Arshad headshot | 512 × 512 (square) | Final headshot provided; an 800px+ version would look sharper on large screens |
@@ -80,7 +80,7 @@ Most photos are final, high-resolution images. The facility exterior is still cr
 2. Which clinical and operational outcomes can be published?
 3. Who should be featured on the Executive Leadership page?
 4. Which post-acute settings should Post-Acute Medical Services explicitly market to beyond SNFs?
-5. What makes Post-Acute Medical Services's model different from MedOne, Eventus and other competitors?
+5. What makes our model different from MedOne, Eventus and other competitors?
 6. What is the ideal next action for a prospective owner-operator visiting the site?
 7. Should provider recruitment or careers be included in the initial sitemap?
 8. Which future portal capabilities should the website architecture accommodate?
