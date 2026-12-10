@@ -51,6 +51,7 @@ Most photos are final, high-resolution images. The facility exterior is still cr
 | `hero-clinician-resident.jpg` | Homepage hero, Our Model | 1928 × 816 (wide) | Final hero image provided |
 | `svc-primary-care.jpg` | Primary Care card | 1536 × 1024 | Final image provided |
 | `svc-medical-directorship.jpg` | Medical Directorship card, About → Who We Are | 1600 × 900 | Final image provided |
+| `svc-wound-care.jpg` | Wound Care (Services, homepage orbit) | 1536 × 1024 | AI-generated placeholder; replace with a real photo when available |
 | `svc-psychological-care.jpg` | Psychological Care card | 1536 × 1024 | Final image provided |
 | `svc-behavioral-health.jpg` | Behavioral Health card | 1600 × 880 | Final image provided |
 | `svc-lab-diagnostics.jpg` | Laboratory & Diagnostics card | 1536 × 1024 | Final image provided |
@@ -101,5 +102,5 @@ Source: *Post-Acute Medical Services Overview 2027* (PowerPoint from the team).
 1. Slide 13's map shades **Illinois** as coming soon, but its list says **Indiana**. The site uses the list (Indiana).
 2. The deck's cover says "**AMA** Post-Acute Medical Services"; the logo supplied for the site says "Post-Acute Medical Services".
 3. **Wound Care** and **Ancillary Services** have one-line descriptions only in the deck; their "What's included" lists are kept short. Add detail if available.
-4. **Wound Care** has no photo of its own yet (it uses the care-team photo).
+4. **Wound Care** photo is AI-generated; swap in a real photo of the team if one is available.
 5. Outcomes & Impact numbers and case studies are still placeholders (the deck has no metrics).
